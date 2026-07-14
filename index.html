@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css">
+</head>
+<body>
+    
+    <nav>
+        <i class="ri-bard-fill" id="logo"></i>
+
+        <ul class="links">
+            <li class="link active">
+                <a href="#free-trial">Free Trial</a>
+            </li>
+            <li class="link">
+                <a href="#aihub">AIHUB</a>
+            </li>
+            <li class="link">
+                <a href="#services">Services</a>
+            </li>
+            <li class="link">
+                <a href="#discover">Discover</a>
+            </li>
+
+            <div class="badge">
+                <span class="dot"></span>
+                <span>AI For All</span>
+            </div>
+        </ul>
+
+        <div class="more">
+            <button class="translate-toggle">
+                <i class="ri-translate-2"></i>
+            </button>
+
+            <div class="login">
+                <span>Login</span>
+                <img src="assets/login.JPG" alt="">
+            </div>
+        </div>
+    </nav>
+
+    <div class="prompt-sec" id="free-trial">
+        <h1 class="title">AI Innovators</h1>
+
+        <div class="prompt-img">
+            <img src="assets/header.JPG">
+            
+            <input type="text" placeholder="Type your prompt here..." id="prompt-input">
+            
+            <div class="tabs">
+                <a href="#" class="tab active">Get Started</a>
+                <a href="#" class="tab">Discover</a>
+                <a href="#" class="tab">API Docs</a>
+                <a href="#" class="tab">AIHUB</a>
+                <a href="#" class="tab">Security</a>
+                <a href="#" class="tab">About Us</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="showcase" id="aihub">
+        <div class="heading one">
+            <h2 class="title">Unleash the potential of AI with AIHUB</h2>
+            <p class="desc">Immerse yourself in the world of Artificial Intelligence with AIHUB. Whether you are a seasoned professional, an avid enthusiast, or a business looking to integrate AI, AIHUB offers the tools and resources you need.</p>
+        </div>
+
+        <div class="gallery">
+            <div class="row up">
+                <img src="assets/img-1.JPG">
+                <img src="assets/img-2.JPG">
+                <img src="assets/img-3.JPG">
+            </div>
+            <div class="row">
+                <img src="assets/img-4.JPG">
+                <img src="assets/img-5.JPG">
+                <img src="assets/img-6.JPG">
+            </div>
+        </div>
+    </div>
+
+    <div class="services" id="services">
+        <div class="heading two">
+            <h2 class="title">Our Services</h2>
+            <p class="desc">At AIHUB, our goal is to democratize AI, making it accessible and beneficial for everyone. Join us in creating a smarter, more interconnected world.</p>
+        </div>
+
+        <div class="services-cards">
+            <div class="card">
+                <div class="card-title">
+                    <div class="gradient one"></div>
+                    <span>AI Innovation</span>
+                </div>
+
+                <div class="card-info">
+                    <h3>Innovation</h3>
+                    <p>Access a powerful suite of AI tools designed to optimize your processes and boost efficiency.</p>
+                </div>
+            </div>
+
+            <div class="card active">
+                <div class="card-title">
+                    <div class="gradient two"></div>
+                    <span>AI Expertise</span>
+                </div>
+
+                <div class="card-info">
+                    <h3>Expertise</h3>
+                    <p>Receive customized advice and solutions from our AI specialists to elevate your projects.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">
+                    <div class="gradient three"></div>
+                    <span>AI Learning</span>
+                </div>
+
+                <div class="card-info">
+                    <h3>Learning</h3>
+                    <p>Utilize a vast array of AI resources, from beginner guides to advanced courses for everyone.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">
+                    <div class="gradient four"></div>
+                    <span>AI Network</span>
+                </div>
+
+                <div class="card-info">
+                    <h3>Network</h3>
+                    <p>Join a dynamic community of AI experts to share ideas and stay updated on trends.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="video-sec" id="discover">
+        <div class="heading three">
+            <h2 class="title">Why choose AIHUB</h2>
+            <p class="desc">Discover our AI tools—from natural language processing to computer vision—that revolutionize your work!</p>
+        </div>
+
+        <div class="video-area">
+            <img src="assets/footer.JPG">
+            <i class="ri-play-large-fill" id="play-btn"></i>
+        </div>
+        
+        <button class="cta">
+            <span>Get Started For Free</span>
+            <i class="ri-shining-fill"></i>
+        </button>
+    </div>
+
+    <footer>
+        <div class="copyright">
+            <span class="dot"></span>
+            <p>
+                Copyright &copy; 2024 Djaber Touati, All Rights Reserved.
+            </p>
+            <span class="dot"></span>
+        </div>
+    </footer>
+
+    <i class="ri-arrow-up-s-line" id="scrollup-btn"></i>
+
+    <script>
+
+        // Scroll Up Functionality  
+        const scrollUpBtn = document.getElementById('scrollup-btn');
+
+        window.onscroll = () => {
+            if (window.scrollY >= 1000) {
+                scrollUpBtn.classList.add('show');
+            } else {
+                scrollUpBtn.classList.remove('show');
+            }
+        };
+
+        scrollUpBtn.onclick = function () {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        };
+
+        // Navigation Links Click Event
+        const navLinks = Array.from(document.querySelectorAll('.links .link'));
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function (e) {
+                navLinks.forEach(link => link.classList.remove('active'));
+                e.currentTarget.classList.add('active');
+            });
+        });
+
+    </script>
+</body>
+</html>
